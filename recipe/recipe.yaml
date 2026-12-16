@@ -29,6 +29,7 @@ build:
 requirements:
   build:
     - ${{ compiler('go-nocgo') }}
+    - go-nocgo >=1.27  # go.mod requires go 1.27.0; GOTOOLCHAIN=local forbids auto-download
     - go-licenses
 
 tests:
